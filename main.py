@@ -138,7 +138,7 @@ def t(ph,bd):
   with u.urlopen(rq) as z:return json.load(z)
  except u.HTTPError as ex:sys.exit(ex)
 while True:
- g=t("/game",{})
- if g["status"]=="done":break
- while g["status"]=="your_move":
-  g=t("/move",{"game":g["game"],"move":h(g)})
+ E=t("/game",{})
+ if E["status"]=="done":break
+ while E["status"]=="your_move":
+  E=t("/move",{"game":E["game"],"move":h(E)})

@@ -1,6 +1,6 @@
 import json,os,sys,urllib.request as u
 U=os.environ.get("MAKEFUN_ENV_URL") or sys.exit("MAKEFUN_ENV_URL is not set")
-M=100000;D=8000
+M=100000;D=16000
 S=[[-1]*32 for _ in range(4)];J=[[-1]*32 for _ in range(4)]
 for s in range(32):
  r=s//4;f=(s%4)*2+r%2
